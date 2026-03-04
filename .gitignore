@@ -1,0 +1,7 @@
+build
+.env
+build/
+out/
+*.class
+*.jar
+.idea/
